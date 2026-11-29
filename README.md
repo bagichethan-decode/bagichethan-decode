@@ -1,37 +1,70 @@
 <div align="center">
-  <img src="./github-banner.png" width="100%">
+
+<img src="./assets/hero-simulation.gif" width="100%" alt="Software Engineering Simulation"/>
+
+<br/>
+
+# CHETHAN LAKSHMAN BAGI
+
+### Software Engineering · Java · Data Structures & Algorithms
+
+Building. Learning. Engineering.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/chethan-bagi-5952a0347/">
+<img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/>
+</a>
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
+</a>
+<a href="mailto:bagichethan@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000"/>
+</a>
+
 </div>
+
+---
 
 ## ABOUT
 
-> Information Science & Engineering student building with Java and strengthening Data Structures & Algorithms.
->
-> Currently working on personal projects, hackathon ideas, and practical software implementations.
->
-> Exploring problem solving, software development, and AI-driven applications.
->
-> **SIH 2025 Grand Finalist**
+Information Science & Engineering student focused on building strong software engineering fundamentals.
 
-## Socials
+- Developing with Java and exploring Data Structures & Algorithms.
+- Building practical software projects and engineering solutions.
+- Interested in distributed systems, backend engineering and intelligent applications.
+- SIH 2025 Grand Finalist.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chethanlbagi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chethan-bagi-5952a0347/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bagichethan@gmail.com)
+---
 
-## GitHub Stats
+## TECH STACK
 
-<p align="center">
-  <img src="./profile/streak.svg" width="496">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./profile/stats.svg" width="496">
-</p>
+<img src="https://skillicons.dev/icons?i=java,nodejs,mysql,git,github,linux&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,nodejs,mysql,git,github,linux">
-</p>
+</div>
 
-<p align="center">
-  <sub>SOFTWARE ENGINEERING · ALGORITHMS · INTELLIGENT SYSTEMS</sub>
-</p>
+---
+
+## GITHUB ACTIVITY
+
+<div align="center">
+
+<img src="./profile/streak.svg" width="70%" />
+
+<br/><br/>
+
+<img src="./profile/stats.svg" width="70%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ENGINEERING WITH PURPOSE.
+
+<sub>SOFTWARE ENGINEERING · SYSTEMS · ALGORITHMS</sub>
+
+</div>
