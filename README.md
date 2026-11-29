@@ -128,7 +128,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:172554&height=3&section=header" width="100%"/>
 
 <div align="center">
-
+  
 <h2>LET'S CONNECT</h2>
 
 <a href="https://instagram.com/chethanlbagi">
