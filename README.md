@@ -1,8 +1,6 @@
-<!-- ================= CYBERPUNK HERO ================= -->
-
 <div align="center">
-
-<img src="./assets/hero-simulation.png" width="100%" alt="Chethan Lakshman Bagi - Cyberpunk Developer Banner"/>
+  <img src="./Cyberpunk%20Developer%20Identity%20Reveal.gif" width="100%" alt="Chethan Lakshman Bagi - Cyberpunk Developer Banner"/>
+</div>
 
 <br/><br/>
 
