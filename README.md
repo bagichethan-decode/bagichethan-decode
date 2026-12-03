@@ -107,7 +107,7 @@
 
 ---
 
-<!-- ================= GITHUB ACTIVITY ================= -->
+<!-- ================= GITHUB ACTIVITYS ================= -->
 
 <h2 align="center">04 / GITHUB ACTIVITY</h2>
 
