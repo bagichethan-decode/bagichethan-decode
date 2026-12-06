@@ -50,7 +50,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SIH_2025-GRAND_FINALIST-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SIH_2025-GRAND_FINALIST-181717?style=flat-square&logo=github&logoColor=white"/>
 
 </div>
 
@@ -90,9 +90,9 @@
 
 <div align="center">
 
-<a href="https://github.com/bagichethan-decode/LYAPUNOV">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bagichethan-decode&repo=LYAPUNOV&theme=github_dark&hide_border=true"/>
-</a>
+  <a href="https://github.com/bagichethan-decode/LYAPUNOV">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=bagichethan-decode&repo=LYAPUNOV&theme=github_dark&hide_border=true"/>
+  </a>
 
 </div>
 
@@ -105,48 +105,33 @@
 
 ---
 
-<!-- ================= GITHUB ACTIVITYS ================= -->
-
-<h2 align="center">04 / GITHUB ACTIVITY</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bagichethan-decode&bg_color=0d1117&color=ffffff&line=64748b&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
-
-</div>
-
-<br/>
-
----
-
 <!-- ================= CONNECT ================= -->
 
-<h2 align="center">05 / CONNECT</h2>
+<h2 align="center">04 / CONNECT</h2>
 
 <div align="center">
 
-<a href="https://instagram.com/chethanlbagi">
-  <img src="https://img.shields.io/badge/INSTAGRAM-181717?style=flat-square&logo=instagram&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/chethan-bagi-5952a0347/">
-  <img src="https://img.shields.io/badge/LINKEDIN-181717?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:bagichethan@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-181717?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
+  <a href="https://instagram.com/chethanlbagi">
+    <img src="https://img.shields.io/badge/INSTAGRAM-181717?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/chethan-bagi-5952a0347/">
+    <img src="https://img.shields.io/badge/LINKEDIN-181717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="mailto:bagichethan@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 
-<br/><br/>
+  <br/><br/>
 
-<sub>BUILD · LEARN · ENGINEER</sub>
+  <sub>BUILD · LEARN · ENGINEER</sub>
 
-<br/>
+  <br/>
 
-<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; SYSTEMS &nbsp; / &nbsp; ALGORITHMS</sub>
+  <sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; SYSTEMS &nbsp; / &nbsp; ALGORITHMS</sub>
 
 </div>
-
 
 
 <!-- ================= GITHUB ACTIVITY ================= -->
