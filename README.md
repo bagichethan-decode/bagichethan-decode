@@ -134,7 +134,8 @@
 </div>
 
 
-<!-- ================= GITHUB ACTIVITY ================= -->
+<!-- ================= GITHUB ACTIVITIES ================= -->
+
 
 <h2 align="center">04 / GITHUB ACTIVITY</h2>
 
